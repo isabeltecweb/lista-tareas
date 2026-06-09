@@ -1,0 +1,88 @@
+/* src/App.css */
+
+body {
+  background-color: #f0fdf4; /* Verde muy clarito para relajar */
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.contenedor-app {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  color: #166534;
+}
+
+.caja-formulario {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+input:focus {
+  border-color: #22c55e;
+}
+
+button {
+  background-color: #22c55e;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #16a34a;
+}
+
+.caja-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.tarea-item {
+  background-color: #f9fafb;
+  padding: 16px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border-left: 4px solid #22c55e;
+  font-size: 1.1rem;
+  animation: aparecer 0.3s ease-out;
+}
+
+.mensaje-vacio {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* Animación para cuando se añade una tarea nueva */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
